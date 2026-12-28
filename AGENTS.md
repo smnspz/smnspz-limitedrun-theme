@@ -28,6 +28,8 @@ Run "npm install" first if node_modules/ is missing.
 
 ## Editing rules
 
+- Before implementing a new feature, check out a new branch (e.g.
+  `git checkout -b feat/<short-name>`); never build features directly on main.
 - Keep layouts/default.html as the single wrapper; every non-standalone template
   is injected as {{ content }}.
 - store.json must stay valid against store.schema.json — "npm run dev" fails
